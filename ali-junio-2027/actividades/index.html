@@ -15,6 +15,10 @@ body{background:#fff;font-size:17px}
 html[lang="de"] .en{display:none}
 html[lang="de"] h1,html[lang="de"] h2,html[lang="de"] h3,html[lang="de"] h4{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
 body{overflow-wrap:break-word}
+.cmp{table-layout:fixed}
+.cmp td,.cmp th{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+@media screen and (max-width:560px){.cmp td:first-child{width:32%}.cmp th,.cmp td{padding:8px 8px;font-size:13px}.cmp .grp td{padding:8px 8px;font-size:12px}table.q td{font-size:14px}}
+
 @media screen and (max-width:560px){html[lang="de"] .hero h1{font-size:clamp(30px,9vw,44px)}}
 
 html:not([lang="de"]) .de{display:none}
